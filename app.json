@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "Lovify",
+    "slug": "lovify",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "scheme": "lovify",
+    "splash": {
+      "backgroundColor": "#E91E63",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.lovify.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E91E63"
+      },
+      "package": "com.lovify.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": ["expo-router", "expo-font"]
+  }
+}
